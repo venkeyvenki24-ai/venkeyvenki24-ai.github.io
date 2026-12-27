@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AV_LIFE_STYLE | Free Editing Projects</title>
+<meta name="description" content="Download free Alight Motion projects, Telugu lyrics edits and cinematic video editing templates from AV_LIFE_STYLE.">
+<meta name="theme-color" content="#080d16">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d16;color:white;font-family:Arial,sans-serif}
+header{padding:24px 18px;text-align:center;background:#101c2b;border-bottom:1px solid #00d9ff}
+.logo{font-size:29px;font-weight:bold;color:#00d9ff}
+header p{color:#b9c9d8}
+nav{display:flex;justify-content:center;gap:20px;padding:16px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none}
+.hero{text-align:center;padding:55px 15px 35px}
+.hero h1{font-size:34px}
+.hero span{color:#00d9ff}
+.hero p{color:#bdc8d4}
+.btn{display:inline-block;background:#00d9ff;color:#06111c;padding:13px 23px;border-radius:9px;text-decoration:none;font-weight:bold;margin-top:12px}
+.search{display:block;width:90%;max-width:500px;margin:20px auto;padding:15px;border-radius:10px;border:1px solid #00d9ff;background:#111c2a;color:white;font-size:16px}
+h2{text-align:center;color:#00d9ff;margin-top:35px}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;padding:18px;max-width:900px;margin:auto}
+.card{background:#142236;border:1px solid #17465a;border-radius:13px;padding:17px;text-align:center}
+.thumb{font-size:42px;padding:18px;background:#0b1725;border-radius:10px}
+.card h3{font-size:17px}
+.card p{font-size:13px;color:#b8c8d7}
+.download{display:block;background:#00d9ff;color:#06111c;text-decoration:none;padding:11px;border-radius:8px;font-weight:bold}
+.info{text-align:center;padding:25px;color:#bac8d5;line-height:1.8}
+footer{text-align:center;padding:25px;background:#101c2b;color:#aabaca}
+footer a{color:#00d9ff}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">AV_LIFE_STYLE</div>
+<p>FREE VIDEO EDITING PROJECT STORE</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#projects">Projects</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h1>WELCOME TO <span>AV_LIFE_STYLE</span></h1>
+<p>Your destination for free editing projects!</p>
+<p>Alight Motion | 3D Lyrics | Cinematic Edits</p>
+<a class="btn" href="#projects">Explore Projects</a>
+</section>
+
+<h2 id="projects">🔥 FREE PROJECT DOWNLOADS</h2>
+<input class="search" id="search" placeholder="Search your projects..." oninput="filterProjects()">
+
+<section class="projects" id="projectList">
+<div class="card">
+<div class="thumb">🎬</div>
+<h3>3D Lyrics Edit</h3>
+<p>Alight Motion Project</p>
+<a class="download" href="https://drive.google.com/" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<div class="thumb">💙</div>
+<h3>Cinematic Edit</h3>
+<p>Video Editing Project</p>
+<a class="download" href="https://drive.google.com/" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<div class="thumb">✨</div>
+<h3>Love Status Edit</h3>
+<p>Alight Motion Project</p>
+<a class="download" href="https://drive.google.com/" target="_blank">Download</a>
+</div>
+</section>
+
+<section class="info" id="about">
+<h2>ABOUT AV_LIFE_STYLE</h2>
+<p>Welcome to my editing world!<br>
+Get free editing projects and learn creative video editing.</p>
+</section>
+
+<section class="info" id="contact">
+<h2>FOLLOW ME</h2>
+<p>For project updates and new edits</p>
+<a class="btn" href="https://instagram.com/av_life_style" target="_blank">Instagram</a>
+</section>
+
+<footer>
+<p>© 2026 AV_LIFE_STYLE | VENKI ADC</p>
+<p>Made with 💙 for Editors</p>
+</footer>
+
+<script>
+function filterProjects(){
+const value=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.card').forEach(card=>{
+card.style.display=card.innerText.toLowerCase().includes(value)?"block":"none";
+});
+}
+</script>
+</body>
+</html>
